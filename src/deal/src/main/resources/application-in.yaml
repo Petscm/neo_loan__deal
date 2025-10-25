@@ -1,0 +1,11 @@
+server:
+  port: 12802
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  datasource:
+    url: jdbc:postgresql://localhost:12900/in
+    driverClassName: org.postgresql.Driver
+    username: neo
+    password: neoneo
